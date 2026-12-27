@@ -31,7 +31,7 @@
         I'm <b>Mayank Dev</b> — a <b>BTech CSE '29</b> student engineering full-stack web apps, desktop software, and AI-powered tools that simplify real everyday workflows.
       </p>
       <p>
-        I've shipped a local-first AI study workspace for <b>Windows &amp; Android</b> (<b>Korsa</b>, v1.0.0 with 51 passing unit tests), an AI-graded coding IDE platform (<b>Staqor</b>), an AI personal finance app (<b>FinEase</b>), and a desktop media downloader (<b>VaultDL</b>).
+        I've shipped a local-first AI study workspace for <b>Windows &amp; Android</b> (<b>Korsa</b>, v1.0.0 with 51 passing unit tests), an AI personal finance app (<b>FinEase</b>), and a desktop media downloader (<b>VaultDL</b>).
       </p>
       <p>
         Currently deepening <b>system design, CS fundamentals, and C++ DSA</b> while moving toward tighter CI/CD and collaborative open-source engineering.
@@ -86,7 +86,6 @@
 | Project | What It Solves | Stack | Link |
 |---|---|---|---|
 | **[Korsa](https://github.com/Mayank-23-Dev/Korsa)** | Local-first AI study workspace turning any folder of PDFs, slides &amp; notes into an indexed Socratic tutor with diagram citations &amp; QR phone sync | `Electron 35` `React 19` `Python` `Capacitor 9` | [![CI](https://github.com/Mayank-23-Dev/Korsa/actions/workflows/ci.yml/badge.svg)](https://github.com/Mayank-23-Dev/Korsa/actions/workflows/ci.yml) [v1.0.0 `.exe`/`.apk`](https://github.com/Mayank-23-Dev/Korsa/releases/latest) |
-| **[Staqor](https://github.com/Mayank-23-Dev/Staqor)** | Coding practice platform with an in-browser Monaco IDE, Groq LLM grading feedback &amp; live replayable solution portfolios | `Next.js` `TypeScript` `Supabase` `Groq` | [Source](https://github.com/Mayank-23-Dev/Staqor) |
 | **[FinEase](https://github.com/Mayank-23-Dev/Finease)** | AI-powered personal finance tracker with smart receipt scanning, budgets &amp; Supabase RLS | `React` `Node.js` `Supabase` `Vite` | [finease.tech](https://finease.tech) *(maintenance)* |
 | **[VaultDL](https://github.com/Mayank-23-Dev/vaultdl)** | Cross-platform desktop media downloader with multi-mode queues, subtitles &amp; auto-updates | `Electron` `React` `TypeScript` `Vite` | [v1.0.0 Release](https://github.com/Mayank-23-Dev/vaultdl/releases/latest) |
 | **[Portfolio](https://github.com/Mayank-23-Dev/Portfolio-Mayank)** | Interactive personal developer portfolio with kinetic scroll animations &amp; case studies | `React 19` `GSAP` `Lenis` `Firebase` | [mayank-dev.in](https://mayank-dev.in) |
