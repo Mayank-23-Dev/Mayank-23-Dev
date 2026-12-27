@@ -13,10 +13,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1100&color=D4A373&center=true&vCenter=true&multiline=false&width=580&height=30&lines=BTech+CSE+'29+%C2%B7+Uttar+Pradesh%2C+India;Web+%C2%B7+Desktop+(Electron)+%C2%B7+Mobile+(Android);850%2B+Contributions+in+the+Last+Year;Open+to+SWE+%26+Full-Stack+Internships" alt="Typing animation" />
 </a>
 
-<br/>
-
-<sub><i>I don't just ship code — I build AI-powered tools that earn a place in your daily workflow.</i></sub>
-
 <br/><br/>
 
 <!-- Thin Liquid-Marble Divider -->
