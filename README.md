@@ -1,16 +1,54 @@
-# 💫 About Me:
-🛠 I’m currently working on<br>Building FinEase- An AI-based Financial System.<br><br>🤝 I’m looking to collaborate on<br>Beginner-friendly open-source projects and meaningful web apps.<br><br>🆘 I’m looking for help with<br>Backend systems, databases, and scaling real-world projects.<br><br>🌱 I’m currently learning<br>C++, DSA, JavaScript, React, and backend fundamentals.<br><br>💬 Ask me about<br>Frontend development, productivity systems, or starting projects as a student.<br><br>⚡ Fun fact<br>I build tools for my own problems first — consistency comes second.
+# Hi, I'm Mayank Dev 👋
 
+**BTech CSE '29 · Full-Stack & SDE · Building AI-powered apps & tools that make everyday life easier**
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/mayank_dev23/) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayankdev23/) 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116.svg?logo=leetcode&logoColor=black)](https://leetcode.com/Mayank_Dev_23/)
+Based in Uttar Pradesh, India · Open to internships & full-stack/SDE opportunities · [mayank-dev.in](https://mayank-dev.in)
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-mayank--dev.in-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://mayank-dev.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mayankdev23-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayankdev23/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Mayank__Dev__23-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/Mayank_Dev_23/)
+[![Email](https://img.shields.io/badge/Email-dmayank2323%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dmayank2323@gmail.com)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-9999FF.svg?style=for-the-badge&logo=Adobe%20Audition&logoColor=white)
 ---
-[![](https://visitcount.itsvg.in/api?id=Mayank-23-Dev&icon=0&color=12)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Featured Projects
+
+| Project | What It Does | Stack | Status / Link |
+|---|---|---|---|
+| **[Korsa](https://github.com/Mayank-23-Dev/Korsa)** | Local-first AI study workspace turning any folder of PDFs, slides, and notes into an indexed Socratic tutor with deep-linked diagram citations, syllabus roadmaps, and QR-paired phone sync | Electron 35 · React 19 · TypeScript · Python (PyMuPDF, Whisper) · Capacitor 9 | [Release v1.0.0 (.exe / .apk)](https://github.com/Mayank-23-Dev/Korsa/releases/latest) |
+| **[Staqor](https://github.com/Mayank-23-Dev/Staqor)** | Coding practice platform with an in-browser Monaco IDE, AI-graded feedback via Groq LLMs, and live replayable solution portfolios for recruiters | Next.js · TypeScript · Supabase · Groq SDK · Monaco Editor | Source |
+| **[FinEase](https://github.com/Mayank-23-Dev/Finease)** | AI-powered personal finance platform with expense tracking, smart receipt scanning, budgets, and Row-Level Security (RLS) on Supabase | React · TypeScript · Node.js · Supabase · Vite | [finease.tech](https://finease.tech) *(under maintenance)* |
+| **[VaultDL](https://github.com/Mayank-23-Dev/vaultdl)** | Cross-platform desktop media downloader with multi-mode downloads, queue management, subtitle selection, and automated engine updates | Electron · React · TypeScript · Vite | [Release v1.0.0](https://github.com/Mayank-23-Dev/vaultdl/releases/latest) |
+| **[Portfolio](https://github.com/Mayank-23-Dev/Portfolio-Mayank)** | Interactive personal developer portfolio featuring kinetic scrolling, project case studies, and technical writing | React 19 · TypeScript · GSAP · Lenis · Firebase | [mayank-dev.in](https://mayank-dev.in) |
+| **[DSA Practice](https://github.com/Mayank-23-Dev/dsa-practice)** | 150+ Data Structures & Algorithms solutions covering core interview patterns | C++ | 250+ commits |
+
+---
+
+## Also Built
+
+- **[Effrt](https://github.com/Mayank-23-Dev/Effrt)** — Group project accountability tool with immutable task proof trails and contribution metrics *(NYC CodeQuest 2026 solo build)*.
+- **[Hactiq 2.0](https://github.com/Mayank-23-Dev/Hactiq_2.0)** — Collaborative goal, streak, and Kanban workspace tracker with Supabase & Firebase.
+- **[KAIROS-9](https://github.com/Mayank-23-Dev/KAIROS-9)** — Scroll-driven, single-continuous-shot 3D sci-fi experience built with React Three Fiber & GSAP.
+
+---
+
+## Tech Stack
+
+- **Languages:** TypeScript, JavaScript, C++, Python, SQL (PL/pgSQL)
+- **Frontend & Motion:** React 19, Next.js, Tailwind CSS, shadcn/ui, GSAP, Lenis, Three.js / R3F
+- **Backend & Data:** Node.js, Express, Supabase (PostgreSQL, Auth, RLS), Firebase, REST APIs
+- **Desktop & Mobile:** Electron, Capacitor (Android), Vite, Vitest
+- **AI & Tooling:** Groq, Google Gemini API, Ollama / OpenAI-compatible endpoints, PyMuPDF, Whisper, Git
+- **Design & Media:** Photoshop, Illustrator, Premiere Pro, After Effects, Blender, Canva
+
+---
+
+## Focus Right Now
+
+- Shipping reliable, well-tested AI-powered tools end-to-end (desktop, mobile, and web)
+- Strengthening CS fundamentals, system design, and DSA in C++
+- Moving toward cleaner CI/CD, automated testing, and open-source collaboration
+
+---
+
+<sub>Always happy to chat about full-stack engineering, AI developer tools, or collaborating on impactful projects — reach out at <a href="mailto:dmayank2323@gmail.com">dmayank2323@gmail.com</a>.</sub>
